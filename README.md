@@ -1,3 +1,5 @@
-# Portfolio de Youssef Alaya
+# Portfolio — Youssef Alaya
 
-Site statique. Modifier `build.py`, puis lancer `python3 build.py` (nécessite Pillow).
+Site statique en anglais (`/`), français (`/fr/`) et arabe (`/ar/`).
+
+Textes dans `content.py`, styles dans `style.css`. Après un changement : `python3 build.py` (nécessite Pillow).
